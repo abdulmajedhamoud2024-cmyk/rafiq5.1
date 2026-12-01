@@ -1,0 +1,33 @@
+{
+  "name": "رفيق الحافظ - 3 | منظومة إدارة الحلقات القرآنية",
+  "short_name": "رفيق الحافظ 3",
+  "description": "منظومة متكاملة لإدارة الحلقات والمراكز القرآنية — تصميم م. عبد الماجد حمود الشرعبي",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f6f4",
+  "theme_color": "#14532d",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
